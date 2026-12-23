@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hi, I'm Khuliso 👋
+# Hi, I'm Khuliso 👋👍
 
 ### AI & Robotics Student | Aspiring AI Engineer | Machine Learning Developer
 
