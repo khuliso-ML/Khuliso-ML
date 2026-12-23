@@ -151,8 +151,3 @@ I'm interested in collaborating on AI projects, exploring innovative technologie
 </div>
 
 
-
-### 📫 Connect With Me
-- **GitHub:** [@khuliso-ML](https://github.com/khuliso-ML)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** kmukwevho38@gmail.com
